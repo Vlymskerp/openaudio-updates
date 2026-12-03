@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "build": 1,
+  "version": "1.4.0-online.1",
+  "size": 1670160,
+  "sha256": "2470e78629bb2d8d46a928716acb367152be9d69d7bbb6218c62f3f8e91d74d6",
+  "path": "firmware/1.4.0-online.1.bin",
+  "signature": "3045022100e827c1222ade97e859a4faaf580a26a8667631b083ebf390ab3600b6fdd55fce02201b087040f1db2d7b6252aa82a64b3b0b424e87d87f38df398eba1bd39d1e0092"
+}
