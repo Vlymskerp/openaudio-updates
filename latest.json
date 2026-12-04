@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "build": 10,
-  "version": "1.4.0-online.10",
-  "size": 1684672,
-  "sha256": "31582840def25af4a2b86437233092013493178a60fe54845893f091376583a8",
-  "path": "firmware/1.4.0-online.10.bin",
-  "signature": "3045022017d956d8d645f574c32f93b7cc0b10414facc8d8607c9d11606b564810975c72022100bfa54e9ec8839e051521eaf57d5812a0656f896ce341f2ba1de17cf93260182c"
+  "build": 11,
+  "version": "1.4.0-online.11",
+  "size": 1697040,
+  "sha256": "52ef58f4d197b9bd0beb907434bbb9301771354e694a02dcec0a70bdc3b37d86",
+  "path": "firmware/1.4.0-online.11.bin",
+  "signature": "3044022051c8009b2e8e243287cf1bc2b9ba78125938b48d726660f92a691bc2595ca56d02207ea3ccf396e7551d5f6f09e61359d94e54f7b78eb46dd25bcef8040702ccb000"
 }
